@@ -12,7 +12,7 @@ html {
 }
 
 body {
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-family: " Calibri, Arial, sans-serif";
     background: #f7f9fc;
     color: #1e293b;
     line-height: 1.7;
@@ -86,9 +86,7 @@ body {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background:
-        linear-gradient(rgba(8, 8, 8, 0.78), rgba(8, 8, 8, 0.82)),
-        url("./imgs/bg.jpg") center/cover no-repeat;
+    background: black;
     color: #fff;
 }
 
@@ -169,16 +167,7 @@ section h2 {
     position: relative;
 }
 
-section h3::after,
-section h2::after {
-    content: "";
-    width: 80px;
-    height: 4px;
-    background: var(--main);
-    display: block;
-    margin: 12px auto 0;
-    border-radius: 50px;
-}
+
 
 .text-muted {
     color: var(--gray) !important;
